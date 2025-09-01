@@ -1,0 +1,186 @@
+/* General Page Layout */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Page Titles */
+h1, h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+button, .book-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, #4cafef, #357ac7);
+  border-radius: 8px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover, .book-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #357ac7, #4cafef);
+}
+
+/* Input Fields */
+input, select {
+  padding: 10px;
+  width: 100%;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Slots List */
+.slots-container {
+  margin-top: 20px;
+}
+
+.slot-card {
+  padding: 15px;
+  margin-bottom: 12px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.slot-card h3 {
+  margin: 0 0 8px;
+  color: #333;
+}
+
+.slot-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Map Container */
+.map-container {
+  margin-top: 20px;
+  height: 400px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #357ac7;
+}
+/* ==== General Reset ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f4f7fc;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* ==== Page Wrapper ==== */
+.page-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ==== Buttons ==== */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 16px;
+  margin-top: 20px;
+  background: linear-gradient(90deg, #4cafef, #357ac7);
+  border-radius: 8px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #357ac7, #4cafef);
+}
+
+/* ==== Search Section ==== */
+.search-container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.search-input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-input:focus {
+  border-color: #4cafef;
+  box-shadow: 0 0 5px rgba(76, 175, 239, 0.5);
+}
+
+/* ==== Slot List ==== */
+.slot-list {
+  margin-top: 20px;
+}
+
+.slot-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.slot-info {
+  font-size: 16px;
+}
+
+.slot-book-btn {
+  padding: 8px 16px;
+  background: #4cafef;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.slot-book-btn:hover {
+  background: #357ac7;
+}
+
+/* ==== Headings ==== */
+h1, h2, h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}

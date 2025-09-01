@@ -1,0 +1,40 @@
+/* MapPage.css */
+.map-page {
+  padding: 20px;
+  text-align: center;
+}
+
+.search-container {
+  margin-bottom: 20px;
+}
+
+.search-container input {
+  padding: 8px;
+  width: 250px;
+  margin-right: 10px;
+}
+
+.parking-list {
+  margin-bottom: 30px;
+}
+
+.parking-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.map-placeholder {
+  height: 300px;
+  width: 80%;
+  margin: 0 auto;
+  border: 2px dashed #888;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

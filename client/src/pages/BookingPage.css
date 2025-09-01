@@ -1,0 +1,248 @@
+/* ===== Page Container ===== */
+.booking-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fa;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* ===== Page Title ===== */
+.booking-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Option Buttons Container */
+.option-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* allows buttons to wrap on small screens */
+  margin-bottom: 30px;
+}
+
+/* Individual Option Button */
+.option-button {
+  flex: 1 1 250px; /* flexible but minimum 250px */
+  max-width: 320px; /* don't stretch too much on large screens */
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #7b5aff, #00ffe0);
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.option-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .option-button {
+    flex: 1 1 45%; /* two buttons side by side */
+    max-width: none;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .option-button {
+    flex: 1 1 100%; /* stack vertically on small screens */
+    padding: 10px 14px;
+    font-size: 0.9rem;
+  }
+}
+
+
+/* ===== Manual Booking Form ===== */
+.manual-booking {
+  background: #1e1e2f;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.manual-booking label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.manual-booking input,
+.manual-booking select {
+  width: 100%;
+  padding: 12px 10px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  background: #29293d;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.manual-booking input:focus,
+.manual-booking select:focus {
+  border-color: #00d4ff;
+  box-shadow: 0 0 8px rgba(0, 212, 255, 0.4);
+}
+
+.manual-booking button {
+  width: 100%;
+  padding: 12px;
+  background: #28a745;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.manual-booking button:hover {
+  background: #218838;
+}
+
+/* ===== Search Box ===== */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #00d4ff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #00aacc;
+}
+
+/* ===== Map Container ===== */
+.map-container {
+  height: 500px;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Slots List ===== */
+.slots-list {
+  background: #1e1e2f;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.slot-card {
+  background: #29293d;
+  padding: 15px 20px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+.slot-card:hover {
+  background: #33334d;
+}
+
+.slot-info {
+  font-size: 16px;
+  color: #fff;
+}
+
+.slot-card button {
+  background: #ff9800;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.slot-card button:hover {
+  background: #e68900;
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 768px) {
+  .booking-container {
+    padding: 20px;
+  }
+
+  .booking-title {
+    font-size: 1.7rem;
+  }
+
+  .option-button {
+    padding: 10px 20px;
+  }
+
+  .manual-booking input,
+  .manual-booking select,
+  .search-box input {
+    padding: 10px;
+    font-size: 15px;
+  }
+
+  .manual-booking button,
+  .search-box button,
+  .slot-card button {
+    font-size: 15px;
+    padding: 10px 14px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .booking-container {
+    padding: 15px;
+  }
+
+  .booking-title {
+    font-size: 1.5rem;
+  }
+
+  .slot-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

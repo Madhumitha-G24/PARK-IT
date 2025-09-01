@@ -1,0 +1,250 @@
+/* home.css */
+
+/* General page styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0, 0, 0, 0.6);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #00e2e6;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00e6e6;
+  border-bottom: 2px solid #00e6e6;
+  padding-bottom: 2px;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #00e6e6;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #ddd;
+}
+
+/* Upcoming events / slots */
+.events-container {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.event-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.event-card h3 {
+  font-size: 20px;
+  color: #00e6e6;
+  margin-bottom: 10px;
+}
+
+.event-card p {
+  font-size: 14px;
+  color: #ddd;
+  margin: 5px 0;
+}
+
+.event-card button {
+  margin-top: 12px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #00e6e6;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.event-card button:hover {
+  background: #00b3b3;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.7);
+  font-size: 14px;
+  color: #bbb;
+  margin-top: 40px;
+}
+/* Common container for booking & success */
+.page-container {
+  max-width: 600px; /* limits width */
+  margin: 50px auto; /* centers container */
+  padding: 25px 30px;
+  background: rgba(30, 30, 47, 0.95); /* slight transparency for overlay effect */
+  color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+/* Headings */
+.page-container h2 {
+  color: #00ffe0;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+/* Inputs */
+.page-container input[type="text"],
+.page-container input[type="number"],
+.page-container input[type="date"],
+.page-container input[type="time"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #555;
+  background-color: #2a2a3e;
+  color: #fff;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.page-container input::placeholder {
+  color: #aaa;
+}
+
+/* Buttons */
+.page-container button {
+  padding: 12px 25px;
+  margin-top: 15px;
+  width: 80%; /* less than 100% */
+  max-width: 300px; /* keeps buttons neat on large screens */
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #7b5aff, #00ffe0);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.page-container button:hover {
+  opacity: 0.9;
+}
+
+/* Slot Cards */
+.slot-card {
+  background: #2a2a3e;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.slot-card p {
+  margin: 0;
+  font-size: 16px;
+  flex: 1 1 auto;
+}
+
+/* Payment display */
+.page-container p {
+  margin-top: 12px;
+  font-size: 16px;
+  color: #00ffe0;
+}
+
+/* Success Message Styling */
+.success-message {
+  color: #00b300; /* green check */
+  font-weight: 600;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.payment-success {
+  color: #00ffe0;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 768px) {
+  .page-container {
+    margin: 30px 20px;
+    padding: 20px;
+  }
+
+  .page-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .page-container button {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .page-container {
+    margin: 20px 15px;
+    padding: 15px;
+  }
+
+  .page-container h2 {
+    font-size: 1.3rem;
+  }
+
+  .page-container button {
+    width: 100%;
+  }
+}

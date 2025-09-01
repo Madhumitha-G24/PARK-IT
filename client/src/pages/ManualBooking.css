@@ -1,0 +1,69 @@
+.manual-booking-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+  background-image: url("https://images.unsplash.com/photo-1590414424912-6c0c7e7b2bb8?auto=format&fit=crop&w=1600&q=80"); /* Parking lot background */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Add a semi-transparent overlay for better readability */
+.manual-booking-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+
+/* Ensure content appears above overlay */
+.manual-booking-container > * {
+  position: relative;
+  z-index: 1;
+  color: #fff; /* Text color for contrast */
+}
+
+input,
+button {
+  padding: 10px;
+  margin: 8px;
+  width: 80%;
+  max-width: 400px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.slot-card {
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.booking-form {
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}

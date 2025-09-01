@@ -1,0 +1,11 @@
+id,city,district,address,total_slots,available_slots,latitude,longitude
+1,Chennai,T Nagar,No.10 North Usman Road,100,85,13.0418,80.2337
+2,Chennai,Adyar,No.25 LB Road,100,78,13.0067,80.2570
+3,Chennai,Velachery,No.88 Velachery Main Road,100,90,12.9801,80.2209
+4,Coimbatore,Gandhipuram,No.12 Cross Cut Road,100,70,11.0174,76.9634
+5,Coimbatore,R S Puram,No.45 East Power House Road,100,88,11.0055,76.9558
+6,Coimbatore,Peelamedu,No.32 Avinashi Road,100,60,11.0189,76.9853
+7,Salem,Hasthampatti,No.22 Cherry Road,100,85,11.6643,78.1460
+8,Salem,Fairlands,No.55 Fairlands Main Road,100,90,11.6691,78.1401
+9,Salem,Ammapet,No.18 Ammapet Bazaar Street,100,75,11.6776,78.1555
+10,Madurai,Anna Nagar,No.14 Anna Nagar Main Road,100,92,9.9305,78.1240
